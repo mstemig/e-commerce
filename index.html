@@ -11,7 +11,7 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <script src="index.js"></script>
+    <script src="index.js" defer></script>
   </head>
   <body>
     <!-- LANDING -->
@@ -29,23 +29,23 @@
             </li>
           </ul>
           <!-- burger menu -->
-          <button class="button__menu" onclick="openmenu()">
+          <button class="btn__menu" onclick="openMenu()">
             <i class="fas fa-bars"></i>
           </button>
           <!-- menu backdrop-->
            <div class="menu__backdrop">
-            <button class="btn__menu btn__menu--close" onclick="closemenu()">
+            <button class="btn__menu btn__menu--close" onclick="closeMenu()">
               <i class="fas fa-times"></i>
             </button>
             <ul class="menu__links">
               <li class="menu__list">
-                <a href="#" class="menu--link" onclick="closemenu()">Home</a>
+                <a href="#" class="menu--link" onclick="closeMenu()">Home</a>
               </li>
               <li class="menu__list">
-                <a href="#features" class="menu--link" onclick="closemenu()">Books</a>
+                <a href="#features" class="menu--link" onclick="closeMenu()">Books</a>
               </li>
               <li class="menu__list">
-                <a href="#" class="menu--link no-cursor" onclick="closemenu()">Contacts</a>
+                <a href="#" class="menu--link no-cursor" onclick="closeMenu()">Contacts</a>
               </li>
             </ul>
            </div>
